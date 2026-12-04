@@ -1,0 +1,30 @@
+listen_addresses = []
+netprobe_timeout = 0
+dnscrypt_servers = true
+doh_servers = true
+odoh_servers = true
+ipv4_servers = true
+ipv6_servers = true
+require_nolog = false
+require_dnssec = false
+require_nofilter = false
+
+[sources.'public-resolvers']
+urls = ['https://download.dnscrypt.info/dnscrypt-resolvers/v3/public-resolvers.md', 'https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/public-resolvers.md']
+cache_file = 'public-resolvers.md'
+minisign_key = 'RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3'
+
+[sources.'relays']
+urls = ['https://download.dnscrypt.info/dnscrypt-resolvers/v3/relays.md', 'https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/relays.md']
+cache_file = 'relays.md'
+minisign_key = 'RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3'
+
+[sources.'odoh-servers']
+urls = ['https://download.dnscrypt.info/dnscrypt-resolvers/v3/odoh-servers.md', 'https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/odoh-servers.md']
+cache_file = 'odoh-servers.md'
+minisign_key = 'RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3'
+
+[sources.'odoh-relays']
+urls = ['https://download.dnscrypt.info/dnscrypt-resolvers/v3/odoh-relays.md', 'https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/odoh-relays.md']
+cache_file = 'odoh-relays.md'
+minisign_key = 'RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3'
